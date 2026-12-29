@@ -2,13 +2,9 @@
 """Genera content/ a partir de proyectos.yml y del README de cada repo.
 
 El README es la única fuente: para corregir una página, se corrige el README.
-Si el repo tiene abierto un PR desde RAMA_REVISION, se enseña el README de esa rama,
-con un aviso, para poder revisarlo aquí antes de aceptarlo.
 
-Uso: python3 herramientas/generar.py     (GITHUB_TOKEN opcional: sin él, sin aviso de PR)
+Uso: python3 herramientas/generar.py
 """
-import json
-import os
 import re
 import shutil
 import sys
@@ -23,15 +19,11 @@ import yaml
 
 RAIZ = Path(__file__).resolve().parent.parent
 SALIDA = RAIZ / 'content'
-RAMA_REVISION = 'tarea/documentacion-proyectos'
-TOKEN = os.environ.get('GITHUB_TOKEN', '')
 
 
-def pide(url, token=False):
+def pide(url):
     """Texto de la URL, o None si no existe. Reintenta los fallos de red."""
     cab = {'User-Agent': 'docs-generador'}
-    if token and TOKEN:
-        cab['Authorization'] = f'Bearer {TOKEN}'
     for intento in range(3):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=cab), timeout=30) as r:
@@ -49,14 +41,6 @@ def pide(url, token=False):
 
 def slug(repo):
     return repo.lstrip('-').lower().replace('.', '-')
-
-
-def pr_abierto(usuario, repo):
-    if not TOKEN:
-        return None
-    q = urllib.parse.urlencode({'state': 'open', 'head': f'{usuario}:{RAMA_REVISION}'})
-    prs = json.loads(pide(f'https://api.github.com/repos/{usuario}/{repo}/pulls?{q}', token=True) or '[]')
-    return prs[0]['html_url'] if prs else None
 
 
 def fuera_de_codigo(texto, f):
@@ -113,9 +97,7 @@ def boton(texto, url, icono, estilo='default'):
 
 def pagina(usuario, seccion, peso, p):
     repo = p['repo']
-    pr = pr_abierto(usuario, repo)
-    rama = RAMA_REVISION if pr else 'HEAD'
-    readme = pide(f'https://raw.githubusercontent.com/{usuario}/{urllib.parse.quote(repo)}/{rama}/README.md')
+    readme = pide(f'https://raw.githubusercontent.com/{usuario}/{urllib.parse.quote(repo)}/HEAD/README.md')
     botones = []
     if p.get('web'):
         botones.append(boton('Abrir la web', p['web'], 'globe', 'primary'))
@@ -123,12 +105,10 @@ def pagina(usuario, seccion, peso, p):
     botones += [boton(t, u, 'book') for t, u in p.get('extra', [])]
     cuerpo = cabecera(title=p.get('titulo', repo), description=p['resumen'], weight=peso, url=f'/proyectos/{slug(repo)}/')
     cuerpo += ' '.join(botones) + '\n\n'
-    if pr:
-        cuerpo += f'> [!info] Texto en revisión\n> Viene de un [cambio pendiente de aceptar]({pr}) en el README.\n\n'
     cuerpo += adapta(readme, usuario, repo) if readme else 'Este repo aún no tiene README.'
     destino = SALIDA / seccion / f'{slug(repo)}.md'
     destino.write_text(cuerpo + '\n')
-    return repo, bool(readme), bool(pr)
+    return repo, bool(readme)
 
 
 def indices(cat):
@@ -171,7 +151,7 @@ def main():
         res = list(ex.map(lambda t: pagina(*t), trabajos))
     indices(cat)
     shutil.copytree(RAIZ / 'paginas', SALIDA, dirs_exist_ok=True)
-    print(f'{len(res)} páginas, {sum(r[2] for r in res)} con el README en revisión')
+    print(f'{len(res)} páginas')
     if sin := [r[0] for r in res if not r[1]]:
         print('Sin README:', ', '.join(sin))
 
