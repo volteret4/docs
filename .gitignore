@@ -1,0 +1,6 @@
+# Lo genera herramientas/generar.py a partir de proyectos.yml y de los README
+/content/
+/public/
+/resources/
+.hugo_build.lock
+__pycache__/

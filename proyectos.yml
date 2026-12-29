@@ -1,0 +1,168 @@
+# Catálogo de la documentación. Una página por proyecto, sacada del README de su repo.
+#   repo:      nombre en GitHub (obligatorio)
+#   titulo:    si no, el nombre del repo
+#   resumen:   una frase para los índices (obligatorio)
+#   web:       versión pública, si la hay
+#   extra:     más documentación: [texto, url]
+# Solo repos públicos: los privados no se listan en una web pública.
+usuario: volteret4
+
+secciones:
+  - id: descubrir
+    titulo: Descubrir música
+    icono: compass
+    intro: Discos nuevos, catálogos enteros y recomendaciones.
+    proyectos:
+      - {repo: dieta-sonora, titulo: Dieta Sonora, resumen: Los discos nuevos de tus artistas en un panel, web: 'https://volteret4.github.io/tumtumpa-web/dieta-sonora/'}
+      - {repo: dieta_sonora, titulo: Dieta Sonora con calendario, resumen: 'Lanzamientos en tu calendario CalDAV o Google, y cuánto tardas en escucharlos', web: 'https://volteret4.github.io/tumtumpa-web/dieta-sonora/'}
+      - {repo: discos_nuevos, titulo: Discos nuevos al calendario, resumen: Lleva los lanzamientos de Muspy a tu calendario, extra: [['Notas internas', 'https://volteret4.github.io/doc_scripts/proyectos/musica-escucha/discos-nuevos/']]}
+      - {repo: escuchowsky, titulo: Escuchowsky, resumen: 'Tres webs para descubrir música a partir de tus escuchas', web: 'https://volteret4.github.io/must_hear/', extra: [['Notas internas', 'https://volteret4.github.io/doc_scripts/proyectos/musica-escucha/escuchowsky/']]}
+      - {repo: charts_sellos, titulo: Charts de sellos, resumen: 'Todo el catálogo de un sello, con vídeos', web: 'https://volteret4.github.io/charts-web/sellos/'}
+      - {repo: charts_artistas, titulo: Charts de artistas, resumen: 'La discografía de un artista, con vídeos', web: 'https://volteret4.github.io/charts-web/artistas/'}
+      - {repo: charts_creditos, titulo: Charts de créditos, resumen: 'Lo producido, mezclado o masterizado por alguien'}
+      - {repo: charts-web, titulo: Charts para navegador, resumen: 'Charts de sellos y artistas sin servidor', web: 'https://volteret4.github.io/charts-web/'}
+      - {repo: freshrss_embeeds, titulo: FreshRSS Embeds, resumen: Reproductores de la música enlazada en tus feeds, web: 'https://volteret4.github.io/freshrss_embeeds/', extra: [['Notas internas', 'https://volteret4.github.io/doc_scripts/proyectos/bots/freshrss-embeeds/']]}
+      - {repo: bancamp_imap, titulo: Bandcamp IMAP, resumen: Web de escucha a partir de tus correos de Bandcamp, web: 'https://volteret4.github.io/bancamp_imap/', extra: [['Notas internas', 'https://volteret4.github.io/doc_scripts/proyectos/bots/bandcamp-imap/']]}
+      - {repo: recomendaciones_rym, titulo: MusicCircle, resumen: Recomendaciones para un grupo de amigos según sus escuchas, web: 'https://volteret4.github.io/recomendaciones_rym/', extra: [['Notas internas', 'https://volteret4.github.io/doc_scripts/proyectos/musica-escucha/consejero-rym/']]}
+      - {repo: yt_playlists, titulo: YT Playlists, resumen: Qué canciones de una playlist de YouTube ya tienes}
+
+  - id: coleccion
+    titulo: Tu colección
+    icono: compact-disc
+    intro: Saber qué tienes, qué te falta y ponerlo en orden.
+    proyectos:
+      - {repo: mfuz, titulo: Music-Fuzzy, resumen: Aplicación de escritorio para explorar tu colección, extra: [['Manual completo', 'https://volteret4.github.io/music-fuzzy-doc/']]}
+      - {repo: mfuzz_docker_web, titulo: Music Web Explorer, resumen: Tu colección de Music-Fuzzy en una web, extra: [['Manual de Music-Fuzzy', 'https://volteret4.github.io/music-fuzzy-doc/']]}
+      - {repo: ya_lo_tengo, titulo: Ya lo tengo, resumen: 'API e iconos de «¿tengo este disco?» para cualquier web'}
+      - {repo: artist-sync, titulo: Artist Sync, resumen: 'Qué artistas tienes en Muspy, Airsonic, qBittorrent y Last.fm', extra: [['Notas internas', 'https://volteret4.github.io/doc_scripts/proyectos/musica-escucha/artist-sync/']]}
+      - {repo: discografia-gaps, titulo: Discografía Gaps, resumen: Los discos que te faltan de cada artista, extra: [['Notas internas', 'https://volteret4.github.io/doc_scripts/proyectos/musica-escucha/discografia-gaps/']]}
+      - {repo: discos_pendientes, titulo: Discos pendientes, resumen: 'Lo que tienes por escuchar, y qué poner ahora'}
+      - {repo: discos_olvidados, titulo: Discos olvidados, resumen: Lo que hace más tiempo que no escuchas}
+      - {repo: sellos-discograficos, titulo: Sellos discográficos, resumen: Tu colección como una red de sellos y artistas}
+      - {repo: mapa_discos, titulo: Mapa de discos, resumen: 'Discografías y géneros en forma de grafo', web: 'https://volteret4.github.io/tumtumpa-web/demo/mapa/'}
+      - {repo: generos, titulo: Géneros, resumen: Unifica la etiqueta de género con tu propia taxonomía}
+      - {repo: etiquetador, titulo: Etiquetador, resumen: 'Completa sello, género, ReplayGain y BPM'}
+      - {repo: trasvase_moode_lidarr, titulo: Trasvase, resumen: Copia de una colección a otra los discos que faltan, web: 'https://volteret4.github.io/tumtumpa-web/demo/trasvase/'}
+      - {repo: '-xodo-musical', titulo: Éxodo musical, resumen: La primera versión de Trasvase, extra: [['Notas internas', 'https://volteret4.github.io/doc_scripts/proyectos/musica-escucha/exodo-musical/']]}
+      - {repo: discogs_wantlist_notifier, titulo: Discogs Wantlist Notifier, resumen: Ofertas de tu wantlist de Discogs por Telegram, extra: [['Notas internas', 'https://volteret4.github.io/doc_scripts/proyectos/musica-escucha/discogs-wantlist-notifier/']]}
+      - {repo: muspy_import, titulo: Muspy Import, resumen: Sigue en Muspy los artistas de tu colección, web: 'https://volteret4.github.io/muspy_import/'}
+      - {repo: base_datos_artistas, titulo: Base de datos de artistas, resumen: Web estática con una página por artista, extra: [['Notas internas', 'https://volteret4.github.io/doc_scripts/proyectos/musica-escucha/base-datos-artistas/']]}
+
+  - id: escuchas
+    titulo: Escuchas y estadísticas
+    icono: chart-line
+    intro: Tu historial de Last.fm y ListenBrainz.
+    proyectos:
+      - {repo: scrobbles, titulo: Scrobbles, resumen: Tu historial de escuchas en una base SQLite}
+      - {repo: lastfm_explorer, titulo: Last.fm Explorer, resumen: 'Busca en tu historial por fecha, género o sello'}
+      - {repo: volteret4.github.io, titulo: Estadísticas del grupo, resumen: Coincidencias musicales entre varios usuarios, web: 'https://volteret4.github.io/', extra: [['Notas internas', 'https://volteret4.github.io/doc_scripts/proyectos/musica-escucha/back-rym-lastfm/']]}
+      - {repo: discogs-scrobbler, titulo: Discogs Scrobbler, resumen: 'App de Android: escanea un disco y haz scrobble', extra: [['Notas internas', 'https://volteret4.github.io/doc_scripts/proyectos/musica-escucha/android-scrobbler/']]}
+
+  - id: dj
+    titulo: DJ y mezclas
+    icono: headphones
+    intro: Preparar, puntuar y publicar sesiones.
+    proyectos:
+      - {repo: mover_mix, titulo: Mover Mix, resumen: Manda la canción que suena a tu carpeta de DJ}
+      - {repo: mix_rater, titulo: Mix Rater, resumen: Puntúa tus temas y encuentra parecidos, web: 'https://volteret4.github.io/tumtumpa-web/demo/rater/', extra: [['Notas internas', 'https://volteret4.github.io/doc_scripts/proyectos/musica-escucha/mix-rater/']]}
+      - {repo: mixxx_info, titulo: Mixxx Info, resumen: Enciclopedia de tu carpeta de DJ, extra: [['Notas internas', 'https://volteret4.github.io/doc_scripts/proyectos/musica-escucha/mixxx-info/']]}
+      - {repo: mix_sessions, titulo: Mix Sessions, resumen: Sesiones grabadas con su tracklist sincronizado, web: 'https://volteret4.github.io/mix_sessions/'}
+      - {repo: tracklist, titulo: Tracklist, resumen: Identifica los temas de un mix de YouTube}
+
+  - id: enciclopedias
+    titulo: Leer sobre música
+    icono: book-open
+    intro: Enciclopedias, prensa y mapas de géneros.
+    proyectos:
+      - {repo: encarta, titulo: Encarta, resumen: Enciclopedia musical que cruza muchas fuentes, web: 'https://volteret4.github.io/encarta/'}
+      - {repo: grapa, titulo: Grapa, resumen: 'Fanzine web con reseñas, entrevistas y artículos', web: 'https://volteret4.github.io/grapa/'}
+      - {repo: ensayos-musicales, titulo: Ensayos musicales, resumen: Mapa musical hecho a partir de podcasts, web: 'https://volteret4.github.io/ensayos-musicales/'}
+      - {repo: historia_musical, titulo: Historia musical, resumen: Árbol interactivo de los géneros, web: 'https://volteret4.github.io/historia_musical/ejemplo.html', extra: [['Notas internas', 'https://volteret4.github.io/doc_scripts/proyectos/musica-escucha/historia-musical/']]}
+
+  - id: libros
+    titulo: Libros de música
+    icono: book
+    intro: 'Libros de historia de la música convertidos en timelines interactivos. Todas las webs funcionan igual.'
+    proyectos:
+      - {repo: libros, titulo: Portada de los libros, resumen: El índice con todos los libros, web: 'https://volteret4.github.io/libros/'}
+      - {repo: scaruffi, titulo: Historia del rock, resumen: Piero Scaruffi, web: 'https://volteret4.github.io/scaruffi/'}
+      - {repo: loops_timeline, titulo: Loops, resumen: Javier Blánquez y Omar León, web: 'https://volteret4.github.io/loops_timeline/'}
+      - {repo: Postpunk, resumen: Simon Reynolds, web: 'https://volteret4.github.io/Postpunk/'}
+      - {repo: jazz, titulo: Historia del jazz, resumen: Ted Gioia, web: 'https://volteret4.github.io/jazz/'}
+      - {repo: HeavyMetal, titulo: Heavy Metal, resumen: Deena Weinstein, web: 'https://volteret4.github.io/HeavyMetal/'}
+      - {repo: '1966', resumen: Jon Savage, web: 'https://volteret4.github.io/1966/'}
+      - {repo: Funk, resumen: Rickey Vincent, web: 'https://volteret4.github.io/Funk/'}
+      - {repo: ComeUp, titulo: The Come Up, resumen: Jonathan Abrams, web: 'https://volteret4.github.io/ComeUp/'}
+      - {repo: TechnoRebels, titulo: Techno Rebels, resumen: Dan Sicko, web: 'https://volteret4.github.io/TechnoRebels/'}
+      - {repo: Flamenco, titulo: El flamenco contado con sencillez, resumen: Carlos Arbelos, web: 'https://volteret4.github.io/Flamenco/'}
+      - {repo: Salsa, titulo: El libro de la salsa, resumen: César Miguel Rondón, web: 'https://volteret4.github.io/Salsa/'}
+      - {repo: DarkWaves, titulo: Dark Waves, resumen: Neil O’Connor, web: 'https://volteret4.github.io/DarkWaves/'}
+      - {repo: EnergyFlash, titulo: Energy Flash, resumen: Simon Reynolds, web: 'https://volteret4.github.io/EnergyFlash/'}
+      - {repo: DividedSoul, titulo: Divided Soul, resumen: David Ritz, web: 'https://volteret4.github.io/DividedSoul/'}
+      - {repo: PartyMusic, titulo: Party Music, resumen: Rickey Vincent, web: 'https://volteret4.github.io/PartyMusic/'}
+      - {repo: AnocheUnDJ, titulo: Anoche un DJ me salvó la vida, resumen: Bill Brewster y Frank Broughton, web: 'https://volteret4.github.io/AnocheUnDJ/'}
+
+  - id: juegos
+    titulo: Juegos
+    icono: gamepad
+    intro: Para jugar en el navegador o en el móvil.
+    proyectos:
+      - {repo: de_que_me_suena, titulo: '¿De qué me suena?', resumen: Adivina la canción, web: 'https://volteret4.github.io/de_que_me_suena/'}
+      - {repo: caratulas_difusas, titulo: Esmerilao, resumen: Adivina el disco por su portada difuminada, web: 'https://volteret4.github.io/caratulas_difusas/'}
+      - {repo: colorear, titulo: Láminas para colorear, resumen: Monta un PDF con láminas sueltas, web: 'https://volteret4.github.io/colorear/'}
+      - {repo: sobrinos, titulo: NFC Music Player, resumen: Tarjetas NFC que ponen un disco, web: 'https://volteret4.github.io/sobrinos/'}
+
+  - id: bots-apps
+    titulo: Bots, apps y casa
+    icono: robot
+    intro: 'Bots de Telegram, apps y utilidades para el día a día.'
+    proyectos:
+      - {repo: bot_conciertos, titulo: Bot de conciertos, resumen: Conciertos y discos nuevos de tus artistas, web: 'https://volteret4.github.io/bot_conciertos/', extra: [['Mover tus artistas', 'https://volteret4.github.io/bot_conciertos/artistas/'], ['Instalación completa', 'https://github.com/volteret4/bot_conciertos/blob/main/docs/INSTALACION.md']]}
+      - {repo: bot_infomusic, titulo: Bot de información musical, resumen: Consulta tu base musical desde Telegram, extra: [['Notas internas', 'https://volteret4.github.io/doc_scripts/proyectos/bots/bot-infomusic/']]}
+      - {repo: comidas, titulo: Comidas, resumen: Planifica la semana según tus turnos y saca la lista de la compra}
+      - {repo: comics-telegram, titulo: Cómics Telegram, resumen: Cómics entre tu biblioteca y Telegram, web: 'https://volteret4.github.io/comics-telegram/'}
+      - {repo: cine, titulo: Cine, resumen: 'De la recomendación a la tele: cola, descarga y Kodi'}
+      - {repo: wallabag_rss_tts, titulo: Podcast TTS, resumen: Convierte artículos en un podcast, extra: [['Notas internas', 'https://volteret4.github.io/doc_scripts/proyectos/apps-dispositivos/podcast-tts/']]}
+      - {repo: yt_clips, titulo: YT Clips, resumen: Recorta y junta trozos de vídeos de YouTube}
+      - {repo: apps, titulo: Apps de Android, resumen: Repositorio F-Droid con mis apps, web: 'https://volteret4.github.io/apps/'}
+      - {repo: mando_bluetooth, titulo: Mando Bluetooth, resumen: Una Raspberry Pi como mando de la tele, extra: [['Notas internas', 'https://volteret4.github.io/doc_scripts/proyectos/apps-dispositivos/mando-bluetooth/']]}
+      - {repo: plantilla_ppi, titulo: Plantilla PPI, resumen: Redacta un Plan de Intervención Personalizado, web: 'https://volteret4.github.io/plantilla_ppi/'}
+      - {repo: frodo, titulo: Frodo, resumen: 'Varios servicios web en una ventana (experimental)'}
+
+  - id: herramientas
+    titulo: Escritorio y notas
+    icono: terminal
+    intro: Scripts, notas y configuración para Linux.
+    proyectos:
+      - {repo: Scripts, resumen: Scripts sueltos para el día a día en Linux, extra: [['Cada script explicado', 'https://volteret4.github.io/doc_scripts/scripts/']]}
+      - {repo: hugo_scripts, titulo: Hugo Scripts, resumen: Crea entradas de blog a partir de un disco}
+      - {repo: second_brain_planificator, titulo: Second Brain, resumen: 'Notas, tareas y calendario en Markdown'}
+      - {repo: zellij_wizard, titulo: Zellij Wizard, resumen: 'Configurador visual de Zellij, y zrun', extra: [['Notas internas', 'https://volteret4.github.io/doc_scripts/proyectos/apps-dispositivos/zellij-wizard/']]}
+      - {repo: markor_webs, titulo: Markor Webs, resumen: Convierte notas de Markor en una web, web: 'https://volteret4.github.io/markor_webs/'}
+
+  - id: webs
+    titulo: Blogs y webs
+    icono: globe
+    intro: Webs de contenido, hechas con Hugo.
+    proyectos:
+      - {repo: vvmm, resumen: Descubrimientos sonoros, web: 'https://volteret4.github.io/vvmm/'}
+      - {repo: amoascucha, titulo: Amoascuchá, resumen: Opiniones sobre discos, web: 'https://volteret4.github.io/amoascucha/'}
+      - {repo: rym, titulo: RYM Hispano, resumen: Blog de un grupo de aficionados, web: 'https://volteret4.github.io/rym/'}
+      - {repo: mihitas, resumen: Notas y recetas cortas de Linux, web: 'https://volteret4.github.io/mihitas/'}
+      - {repo: about, resumen: Portfolio personal, web: 'https://volteret4.github.io/about/'}
+      - {repo: portfolio, resumen: Primera versión del portfolio, web: 'https://volteret4.github.io/portfolio/'}
+
+  - id: tumtumpa
+    titulo: tumtumpa
+    icono: cubes
+    intro: El conjunto que instala y enlaza muchos de estos proyectos.
+    proyectos:
+      - {repo: tumtumpa-web, titulo: tumtumpa, resumen: Índice público e instalador por módulos, web: 'https://volteret4.github.io/tumtumpa-web/'}
+
+# Webs de documentación que ya existían. Se quedan como están y se enlazan.
+otras:
+  - ['doc_scripts', 'https://volteret4.github.io/doc_scripts/', 'https://github.com/volteret4/doc_scripts', 'Los scripts y proyectos vistos por dentro: qué hace cada pieza y cómo encajan']
+  - ['music-fuzzy-doc', 'https://volteret4.github.io/music-fuzzy-doc/', 'https://github.com/volteret4/music-fuzzy-doc', 'Manual de Music-Fuzzy: instalación, claves y cada pestaña, con capturas']
+  - ['Guía del bot de conciertos', 'https://volteret4.github.io/bot_conciertos/', 'https://github.com/volteret4/bot_conciertos', 'Cómo usar el bot, sin tecnicismos']
+  - ['Tutorial de Cómics Telegram', 'https://volteret4.github.io/comics-telegram/', 'https://github.com/volteret4/comics-telegram', 'Instalación paso a paso según tu sistema']
+  - ['Índice de tumtumpa', 'https://volteret4.github.io/tumtumpa-web/', 'https://github.com/volteret4/tumtumpa-web', 'Módulos, demos e instalador']

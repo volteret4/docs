@@ -1,0 +1,38 @@
+baseURL = 'https://volteret4.github.io/docs/'
+title = 'Documentación'
+theme = 'hugo-theme-relearn'
+locale = 'es-ES'
+defaultContentLanguage = 'es'
+enableEmoji = false
+
+[params]
+  themeVariant = [
+    { identifier = 'relearn-auto', name = 'Automático', auto = [] },
+    { identifier = 'zen-light', name = 'Claro' },
+    { identifier = 'zen-dark', name = 'Oscuro' },
+  ]
+  linkTitle = 'Documentación'
+  disableLanguageSwitchingButton = true
+  disableGeneratorVersion = true
+  collapsibleMenu = true
+  alwaysopen = false
+  disableLandingPageButton = true
+
+[outputs]
+  home = ['html', 'rss']
+  section = ['html']
+  page = ['html']
+
+[markup.goldmark]
+  duplicateResourceFiles = false
+[markup.goldmark.parser]
+  autoHeadingIDType = 'github'
+[markup.goldmark.renderer]
+  unsafe = true
+[markup.highlight]
+  noClasses = false
+
+[[menu.shortcuts]]
+  name = "<i class='fab fa-github'></i> GitHub"
+  url = 'https://github.com/volteret4'
+  weight = 10
