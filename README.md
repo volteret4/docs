@@ -41,13 +41,3 @@ GitHub Actions vuelve a publicar la web en cada push y cada madrugada. Para no e
 ```bash
 gh workflow run publicar.yml -R volteret4/docs
 ```
-
-### README en revisión
-
-Si un repo tiene abierto un PR desde la rama `tarea/documentacion-proyectos`, la web enseña ese README con un aviso, para leerlo antes de aceptarlo. Para aceptarlos:
-
-```bash
-herramientas/readmes_pendientes.sh
-```
-
-Lista los PR abiertos. Con `--aceptar` los mergea todos, y con `--aceptar REPO...`, solo esos.
